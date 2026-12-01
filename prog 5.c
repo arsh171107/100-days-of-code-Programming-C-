@@ -2,14 +2,16 @@
 
 int main()
 {
-    float celsius, fahrenheit;
+    int a, b, temp;
 
-    printf("Enter temperature in Celsius: ");
-    scanf("%f", &celsius);
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
 
-    fahrenheit = (celsius * 9 / 5) + 32;
+    temp = a;
+    a = b;
+    b = temp;
 
-    printf("Fahrenheit = %.2f\n", fahrenheit);
+    printf("After swap: %d %d\n", a, b);
 
     return 0;
 }

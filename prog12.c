@@ -1,19 +1,19 @@
 #include <stdio.h>
 
 int main() {
-    int num;
+    int year;
 
-    printf("Enter an integer: ");
-    scanf("%d", &num);
+    printf("Enter a year: ");
+    scanf("%d", &year);
 
-    if (num >= 0) {
-        if (num == 0)
-            printf("Zero");
-        else
-            printf("Positive");
-    } else {
-        printf("Negative");
-    }
+    if (year % 400 == 0)
+        printf("Leap year");
+    else if (year % 100 == 0)
+        printf("Not a leap year");
+    else if (year % 4 == 0)
+        printf("Leap year");
+    else
+        printf("Not a leap year");
 
     return 0;
 }
